@@ -28,3 +28,8 @@ export const trackLocaleSwitch = (..._args: unknown[]): void => {};
 export const trackCalcConfigStart = (..._args: unknown[]): void => {};
 export const trackEarlyResult = (..._args: unknown[]): void => {};
 export const trackPrecomputedOpen = (..._args: unknown[]): void => {};
+export const trackResultNode = (..._args: unknown[]): void => {};
+export const trackResultView = (..._args: unknown[]): void => {};
+export const trackEquityRun = (..._args: unknown[]): void => {};
+export const trackEquityEdit = (..._args: unknown[]): void => {};
+export const logUsage = (..._args: unknown[]): void => {};
