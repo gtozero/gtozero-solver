@@ -30,5 +30,6 @@ export const MAIN_SITE_CONFIG: MainSite = {
   languagePicker: true, // gtozero.com은 en·es뿐이라 페깅할 언어별 사이트가 없다
   homeOnlyLinks: true,
   utmSource: "app",
-  privacyUrl: "", // gtozero 쪽 방침 페이지가 정해지면 넣는다
+  usageSiteKey: "site:gtozero", // GTOZero판과 같은 테이블 · 이 판 행 구분(12-09)
+  privacyUrl: "https://gtozero.com/privacy", // 12-09 라이브 · ko 외 언어는 privacy-link.ts가 #en을 붙인다
 };
